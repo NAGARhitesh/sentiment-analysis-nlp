@@ -1,0 +1,8 @@
+{
+    "tfidf__max_features": 10000,
+    "tfidf__min_df": 3,
+    "tfidf__ngram_range": [
+        1,
+        2
+    ]
+}
